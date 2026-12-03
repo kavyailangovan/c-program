@@ -3,7 +3,7 @@ int main()
 {
     int marks;
     printf("Enter marks:\n");
-    scanf("%d\n",&marks);
+    scanf("%d",&marks);
     if(marks>=90 & marks<=100)
     {
         printf("A-GRADE");
