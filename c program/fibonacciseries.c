@@ -9,7 +9,7 @@ int main()
     scanf("%d",&N);
     printf("%d ",a);
     printf("%d ",b);
-    for (i=3;i<=N;++i)
+    for (i=3;i<=N;i++)
      {
         c=a+b;
         printf("%d ",c);
