@@ -10,7 +10,7 @@ int main()
     printf("NAME:\n");
     scanf("%39s",name);
     printf("SECTION:\n");
-    scanf(" %c",&sec);
+    scanf(" %c",&sec);//use space before %c to consume any leftover whitespace
     printf("ROLLNO:\n");
     scanf("%d",&roll_no);
     printf("QUIZ SCORE:\n");
