@@ -1,24 +1,28 @@
 # include <stdio.h>
-int main ()
+int main()
 {
-    int age,marks;
-    char name [25];
-    printf("ENTER STUDENT AGE:\n");
-    scanf ("%d",&age);
-    printf("ENTER STUDENT MARKS:\n");
-    scanf("%d",&marks);
-    printf("ENTER STUDENT NAME :\n");
-    fgets (name,sizeof(name),stdin);
-    if (age>=18)
+    int i,n,avg,sum,count;
+    int h [100];
+    sum=0;
+    count=0;
+    printf("enter total number of people:\n");
+    scanf("%d",&n);
+    for (i=0;i<n;i++)
     {
-        if (marks>=75)
-        {
-            printf(" %s is ELIGIBLE FOR ADMISSION\n",name);
-        }
+        printf("ENTER THE HEIGHT :\n");
+        scanf ("%d",&h[i]);
+        sum=sum+h[i];
     }
-    else 
+    avg=sum/n;
+    for (i=0;i<n;i++)
     {
-        printf("%s IS NOT ELIGIBLE DUE TO AGE\n",name);
+
+     if (h[i]>avg)
+      {   
+        count=count+1;
+        printf("HEIGHT ABOVE AVG IS :%d\n",h[i]);
+      }
     }
+    printf("NUMBER OF PEOPLE ABOVE AVG HEIGHT IS %d\n",count);
     return 0;
 }
