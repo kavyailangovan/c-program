@@ -1,32 +1,33 @@
 #include <stdio.h>
 int main()
 {
-  int i,arr[10],n,m,c;
-  printf("enter number of elements:\n");
-  scanf("%d",&n);
-  printf("the elements are:");
-  for (i=0;i<n;i++)
-  {
-    scanf("%d",&arr[i]);
-  }
-  printf("enter element to be searched:");
-  scanf("%d",&m);
-  for (i=0;i<n;i++)
+    int i, n, m, arr[10];
+
+    printf("Enter the number of elements:\n");
+    scanf("%d", &n);
+
+    printf("Enter the array elements:\n");
+    for(i = 0; i < n; i++)
     {
-        if (arr[i]==m)
+        scanf("%d", &arr[i]);
+    }
+
+    printf("Enter the element to be searched:\n");
+    scanf("%d", &m);
+
+    for(i = 0; i < n; i++)
+    {
+        if(arr[i] == m)
         {
-            c=1;
+            printf("Element found at position %d", i + 1);
             break;
         }
-        
     }
-    if (c==0)
+
+    if(i == n)
     {
-    printf("the number is not in the list");
+        printf("Element not found");
     }
-    else
-    {
-        printf("the number is found at %d",i);
-    }
-  return 0;
+
+    return 0;
 }
